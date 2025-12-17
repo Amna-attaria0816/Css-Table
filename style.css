@@ -1,0 +1,49 @@
+body{
+    background-color:#1f263a;
+    color: aliceblue;
+}
+h1{
+    text-align: center;
+    color: rgb(231, 231, 78);
+}
+span{
+    color:rgb(5, 195, 216);
+}
+p{
+    color: rgb(233, 83, 63);
+    text-align: center;
+}
+table{
+    border: 2px solid transparent;
+    border-collapse: collapse;
+    width: 100%;
+    text-align: center;
+}
+ th {
+  padding: 15px;
+  color: #00bcd4;
+  font-weight: bold;
+  border-bottom: 2px solid #2f3b52;
+}
+
+tr {
+  background: #2a324b;
+  border-bottom: 1px solid #3a4563;
+}
+td {
+  padding: 15px;
+}
+
+.site {
+  color: #f06292;
+  font-weight: bold;
+  text-align: left;
+}
+
+.highlight:hover{
+    background-color: yellow;
+    color: black;
+    border-style: ridge;
+  
+}
+
